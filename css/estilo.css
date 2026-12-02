@@ -10,7 +10,7 @@ body{
 
 header{
     width: 100%;
-    background-color: #9e0e4a;
+    background-color: #1F3044;
     position: fixed;
     
 }
@@ -27,22 +27,21 @@ nav ul{
 }
 nav ul li{
     float: left;
-    margin-left: 15px;
+    margin-left: 25px;
     padding: 5px 10px;/*Espaçamento interno*/
     font-weight: bold;
     line-height: 4.2;
-    color: white;
+    color: #d4a359
 
 }
 
 nav ul .BOTAO:hover{
     background-color: rgba(252, 252, 252, 0.2);
-    
 }
 
 #banner{
     padding-top: 80px;
-    
+    text-align: center;
 }
 /*###### CONTEUDO ######*/
 
@@ -67,11 +66,24 @@ article{
 
 footer{
     width: 100%;
-    background-color: #9e0e4a;
+    background-color: #1F3044;
     text-align: center;
-    color: white;
-    padding: 60px 0px;
+    color: #D4A359;
+    padding: 20px 0px;
     clear: both;
+    float: left;
+}
+
+#logo{
+    padding-top: 10px;
+
+}
+
+#logo01{
+    margin-top:  15px;
+    margin-left: 15px;
+    margin-right: 20px;
+    margin-bottom: 10px;
     float: left;
 }
 
